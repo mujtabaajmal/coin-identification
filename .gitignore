@@ -1,0 +1,20 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+*.egg-info/
+
+# Model weights (too large for GitHub)
+models/*.pt
+models/*.pth
+models/*.bin
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+EOF

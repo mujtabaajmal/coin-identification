@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+torch
+torchvision
+timm
+easyocr
+pillow
+pandas
+gradio
+opencv-python-headless

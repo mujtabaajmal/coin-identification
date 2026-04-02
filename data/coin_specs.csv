@@ -1,0 +1,212 @@
+class_label,coin_name,country,denomination,composition,diameter_mm,thickness_mm,weight_g,mint_year_start,mint_year_end,note
+1,1 Cent (Australian dollar),Australia,1 Cent,Bronze,17.65,1.3,2.6,1966,2025,Common pre-1992 copper-bronze cent; platypus reverse.
+2,2 Cents (Australian dollar),Australia,2 Cents,Bronze,21.59,1.85,5.2,1966,2025,Bronze issue with frilled-neck lizard; withdrawn from circulation.
+3,5 Cents (Australian dollar),Australia,5 Cents,Cupronickel,19.41,1.3,2.83,1966,2025,Echidna reverse; standard circulation coin.
+4,10 Cents (Australian dollar),Australia,10 Cents,Cupronickel,23.6,1.5,5.65,1966,2025,Lyrebird reverse; circulation type.
+5,20 Cents (Australian dollar),Australia,20 Cents,Cupronickel,28.65,2.5,11.3,1966,2025,Platypus reverse; large round coin.
+6,50 Cents (Australian dollar),Australia,50 Cents,Cupronickel (12‑sided),31.65,2,15.55,1966,2025,Dodecagonal; Coat of Arms reverse.
+7,1 Dollar (Australian dollar),Australia,1 Dollar,Aluminium‑bronze,25,2.8,9,1966,2025,Kangaroo design; standard dollar.
+8,2 Dollars (Australian dollar),Australia,2 Dollars,Aluminium‑bronze,20.5,2.8,6.6,1966,2025,"Small, gold-colour circulation coin."
+9,1 Centavo (Brazilian Real),Brazil,1 Centavo,Copper/steel (approx.),16.2,1.79,23,1966,2025,Common low-denomination coin.
+10,5 Centavos (Brazilian Real),Brazil,5 Centavos,Copper/steel (approx.),18.22,1.79,3.4,1966,2025,Small circulation coin.
+11,10 Centavos (Brazilian Real),Brazil,10 Centavos,Cu‑Ni/steel (approx.),20.24,1.79,4.6,1966,2025,Mid‑size circulation coin.
+12,25 Centavos (Brazilian Real),Brazil,25 Centavos,Copper/steel (approx.),18.22,1.79,3.4,1966,2025,Small circulation coin.
+13,1 Real (Brazilian Real),Brazil,1 Real,Varies (approx.),22.27,1.79,6.9,1966,2025,Primary unit coin.
+14,1 Penny (British Pound),United Kingdom,1 Penny,Copper‑plated steel,20.3,1.65,3.56,1966,2025,Decimal penny; portcullis/shield designs.
+15,2 Pence (British Pound),United Kingdom,2 Pence,Copper‑plated steel,25.9,2.03,7.12,1966,2025,Decimal 2p; Tudor Rose/shield designs.
+16,5 Pence (British Pound),United Kingdom,5 Pence,Nickel‑plated steel,18,1.77,3.25,1966,2025,Small silver‑colour coin; royal shield series.
+17,10 Pence (British Pound),United Kingdom,10 Pence,Nickel‑plated steel,24.5,2.05,6.5,1966,2025,Medium silver‑colour coin; royal shield.
+18,20 Pence (British Pound),United Kingdom,20 Pence,Cu‑Ni heptagon,21.4,1.7,5,1966,2025,Equilaterally curved heptagon; crowned Tudor Rose.
+19,50 Pence (British Pound),United Kingdom,50 Pence,Cu‑Ni heptagon,27.3,1.78,8,1966,2025,Heptagonal; many commemoratives.
+20,1 Pound (British Pound),United Kingdom,1 Pound,Bimetallic (Cu‑Ni/Ni‑Brass),23.43,2.8,8.75,1966,2025,12‑sided bimetallic pound (post‑2017).
+21,2 Pounds (British Pound),United Kingdom,2 Pounds,Bimetallic (Cu‑Ni/Ni‑Brass),28.4,2.5,12,1966,2025,Bimetallic; ‘Standing on the Shoulders of Giants’ edge.
+22,1 Cent (Canadian Dollar),Canada,1 Cent,Copper‑plated zinc/steel,19.05,1.45,2.35,1966,2025,Maple leaf cent (withdrawn 2012).
+23,5 Cents (Canadian Dollar),Canada,5 Cents,Nickel/Cu‑Ni,21.2,1.76,3.95,1966,2025,Beaver nickel; composition varies by year.
+24,10 Cents (Canadian Dollar),Canada,10 Cents,Nickel/Cu‑Ni,18.03,1.22,1.75,1966,2025,Bluenose schooner dime.
+25,25 Cents (Canadian Dollar),Canada,25 Cents,Nickel/Cu‑Ni,23.88,1.58,4.4,1966,2025,Caribou quarter; many commemoratives.
+26,50 Cents (Canadian Dollar),Canada,50 Cents,Nickel/Cu‑Ni,27.13,1.95,6.9,1966,2025,"Coat of Arms half dollar, low circulation."
+27,1 Dollar (Canadian Dollar),Canada,1 Dollar,Ni‑brass (Loonie),26.5,1.95,7,1966,2025,Loonie; 11‑sided rim.
+28,2 Dollars (Canadian Dollar),Canada,2 Dollars,Bimetallic (Toonie),28,1.75,6.92,1966,2025,Bimetallic toonie; polar bear reverse.
+29,1 Peso (Chilean Peso),Chile,1 Peso,Varies (approx.),22.27,1.79,6.9,1966,2025,Primary unit coin.
+30,5 Pesos (Chilean Peso),Chile,5 Pesos,Varies (approx.),26.3,1.79,9.13,1966,2025,High‑value coin; specs vary.
+31,10 Pesos (Chilean Peso),Chile,10 Pesos,Varies (approx.),22.5,1.79,10,1966,2025,Specs vary by series.
+32,50 Pesos (Chilean Peso),Chile,50 Pesos,Varies (approx.),22.5,1.79,10,1966,2025,Specs vary by series.
+33,100 Pesos (Chilean Peso),Chile,100 Pesos,Varies (approx.),22.5,1.79,10,1966,2025,Specs vary by series.
+34,500 Pesos (Chilean Peso),Chile,500 Pesos,Varies (approx.),22.5,1.79,10,1966,2025,Specs vary by series.
+35,1 Jiao (Chinese Yuan Renminbi),China,1 Jiao,Aluminum,22,1.6,10,1966,2025,Small jiao coin.
+36,5 Jiao (Chinese Yuan Renminbi),China,5 Jiao,Nickel‑plated steel,20.5,1.65,3.8,1966,2025,Modern 5‑jiao coin.
+37,1 Yuan (Chinese Yuan Renminbi),China,1 Yuan,Nickel‑plated steel,25,1.85,6.1,1966,2025,Modern 1‑yuan coin.
+38,10 Hellers (Czech Koruna),Czech Republic,10 Hellers,Varies (approx.),22.5,1.79,10,1966,2025,Specs vary by series.
+39,20 Hellers (Czech Koruna),Czech Republic,20 Hellers,Varies (approx.),22.5,1.79,7.65,1966,2025,Specs vary by series.
+40,50 Hellers (Czech Koruna),Czech Republic,50 Hellers,Varies (approx.),22.5,1.79,7.65,1966,2025,Specs vary by series.
+41,1 Koruna (Czech Koruna),Czech Republic,1 Koruna,Varies (approx.),22.5,1.79,7.65,1966,2025,Specs vary by series.
+42,2 Koruny (Czech Koruna),Czech Republic,2 Koruny,Varies (approx.),22.5,1.79,7.65,1966,2025,Specs vary by series.
+43,5 Korun (Czech Koruna),Czech Republic,5 Korun,Varies (approx.),22.5,1.79,7.65,1966,2025,Specs vary by series.
+44,10 Korun (Czech Koruna),Czech Republic,10 Korun,Varies (approx.),22.5,1.79,7.65,1966,2025,Specs vary by series.
+45,20 Korun (Czech Koruna),Czech Republic,20 Korun,Varies (approx.),22.5,1.79,7.65,1966,2025,Specs vary by series.
+46,50 Korun (Czech Koruna),Czech Republic,50 Korun,Varies (approx.),22.5,1.79,7.65,1966,2025,Specs vary by series.
+47,25 Ore (Danish Krone),Denmark,25 Ore,Varies (approx.),22.5,1.79,7.65,1966,2025,Specs vary by series.
+48,50 Ore (Danish Krone),Denmark,50 Ore,Varies (approx.),22.5,1.79,7.65,1966,2025,Specs vary by series.
+49,1 Krone (Danish Krone),Denmark,1 Krone,Varies (approx.),22.27,1.79,6.9,1966,2025,Primary unit coin.
+50,2 Kroner (Danish Krone),Denmark,2 Kroner,Often bimetallic (approx.),25.29,1.79,8.12,1966,2025,High‑value circulation coin.
+51,5 Kroner (Danish Krone),Denmark,5 Kroner,Varies (approx.),26.3,1.79,9.13,1966,2025,High‑value coin; specs vary.
+52,10 Kroner (Danish Krone),Denmark,10 Kroner,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+53,20 Kroner (Danish Krone),Denmark,20 Kroner,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+54,1 euro Cent (Euro),Spain,1 euro Cent,Copper‑plated steel,16.25,1.67,2.3,1966,2025,EU common obverse; country‑specific reverse.
+55,2 euro Cent (Euro),Spain,2 euro Cent,Copper‑plated steel,18.75,1.67,3.06,1966,2025,Small bronze‑colour coin.
+56,5 euro Cent (Euro),Spain,5 euro Cent,Copper‑plated steel,21.25,1.67,3.92,1966,2025,Bronze‑colour; globe design.
+57,10 euro Cent (Euro),Spain,10 euro Cent,Nordic gold,19.75,1.93,4.1,1966,2025,Gold‑colour; reeded edge.
+58,20 euro Cent (Euro),Spain,20 euro Cent,Nordic gold,22.25,2.14,5.74,1966,2025,Spanish flower edge.
+59,50 euro Cent (Euro),Spain,50 euro Cent,Nordic gold,24.25,2.38,7.8,1966,2025,Large gold‑colour coin.
+60,1 Euro (Euro),Spain,1 Euro,Bimetallic,23.25,2.33,7.5,1966,2025,Bimetallic; EU map design.
+61,2 Euro (Euro),Spain,2 Euro,Bimetallic,25.75,2.2,8.5,1966,2025,Largest euro coin; lettered edge.
+62,10 Cents (Hong Kong dollar),Hong Kong,10 Cents,Bronze/Brass,17.5,1.52,2.6,1966,2025,Small brass‑colour coin.
+63,50 Cents (Hong Kong dollar),Hong Kong,50 Cents,Cupronickel,22.5,1.78,4.92,1966,2025,Wavy‑edge type common.
+64,1 Dollar (Hong Kong dollar),Hong Kong,1 Dollar,Cupronickel,25.5,2.06,7.1,1966,2025,Standard $1; bauhinia series.
+65,2 Dollars (Hong Kong dollar),Hong Kong,2 Dollars,"Cupronickel, wavy edge",28,2.2,8.4,1966,2025,Distinctive wavy‑edge coin.
+66,5 Dollars (Hong Kong dollar),Hong Kong,5 Dollars,Cupronickel,27.5,3.2,13.5,1966,2025,Thick $5 piece.
+67,1 Forint (Hungarian Forint),Hungary,1 Forint,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+68,2 Forint (Hungarian Forint),Hungary,2 Forint,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+69,5 Forint (Hungarian Forint),Hungary,5 Forint,"Cupronickel, wavy edge",22.5,1.79,6.9,1966,2025,Specs vary by series.
+70,10 Forint (Hungarian Forint),Hungary,10 Forint,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+71,20 Forint (Hungarian Forint),Hungary,20 Forint,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+72,50 Forint (Hungarian Forint),Hungary,50 Forint,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+73,100 Forint (Hungarian Forint),Hungary,100 Forint,"Cupronickel, wavy edge",22.5,1.79,6.9,1966,2025,Specs vary by series.
+74,200 Forint (Hungarian Forint),Hungary,200 Forint,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+75,25 Paise (Indian Rupee),India,25 Paise,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+76,50 Paise (Indian Rupee),India,50 Paise,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+77,1 Rupee (Indian Rupee),India,1 Rupee,"Cupronickel, wavy edge",22.5,1.79,6.9,1966,2025,Specs vary by series.
+78,2 Rupees (Indian Rupee),India,2 Rupees,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+79,5 Rupees (Indian Rupee),India,5 Rupees,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+80,10 Rupees (Indian Rupee),India,10 Rupees,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+81,50 Rupiah (Indonesian Rupiah),Indonesia,50 Rupiah,"Cupronickel, wavy edge",22.5,1.79,6.9,1966,2025,Specs vary by series.
+82,100 Rupiah (Indonesian Rupiah),Indonesia,100 Rupiah,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+83,200 Rupiah (Indonesian Rupiah),Indonesia,200 Rupiah,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+84,500 Rupiah (Indonesian Rupiah),Indonesia,500 Rupiah,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+85,1000 Rupiah (Indonesian Rupiah),Indonesia,1000 Rupiah,"Cupronickel, wavy edge",22.5,1.79,6.9,1966,2025,Specs vary by series.
+86,5 Agorot (Israeli New Shekel),Israel,5 Agorot,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+87,10 Agorot (Israeli New Shekel),Israel,10 Agorot,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+88,1 2 New Sheqel (Israeli New Shekel),Israel,1 2 New Sheqel,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+89,1 New Sheqel (Israeli New Shekel),Israel,1 New Sheqel,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+90,2 New Sheqalim (Israeli New Shekel),Israel,2 New Sheqalim,"Cupronickel, wavy edge",25.29,1.79,8.12,1966,2025,High‑value circulation coin.
+91,5 New Sheqalim (Israeli New Shekel),Israel,5 New Sheqalim,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+92,10 New Sheqalim (Israeli New Shekel),Israel,10 New Sheqalim,Cupronickel,22.5,1.79,6.9,1966,2025,Specs vary by series.
+93,1 Yen (Japanese Yen),Japan,1 Yen,Aluminum,20,1.5,1,1966,2025,Lightweight aluminium coin.
+94,5 Yen (Japanese Yen),Japan,5 Yen,Brass (holed),22,1.5,3.75,1966,2025,Holed coin; agriculture/industry motifs.
+95,10 Yen (Japanese Yen),Japan,10 Yen,Bronze,23.5,1.5,4.5,1966,2025,Phoenix Hall design.
+96,50 Yen (Japanese Yen),Japan,50 Yen,Cu‑Ni (holed),21,1.7,4,1966,2025,Holed; chrysanthemums.
+97,100 Yen (Japanese Yen),Japan,100 Yen,Cu‑Ni,22.6,1.7,4.8,1966,2025,Sakura reverse.
+98,500 Yen (Japanese Yen),Japan,500 Yen,Nickel‑brass,26.5,2,7,1966,2025,High‑value circulation coin.
+99,1 Won (Korean Won),South Korea,1 Won,Aluminum,17.2,1.2,0.72,1966,2025,Aluminium low‑value coin.
+100,5 Won (Korean Won),South Korea,5 Won,Bronze,20.4,1.52,2.95,1966,2025,Bronze 5‑won.
+101,10 Won (Korean Won),South Korea,10 Won,Brass,18,1.3,1.22,1966,2025,Brass 10‑won.
+102,50 Won (Korean Won),South Korea,50 Won,Cu‑Ni,21.6,1.3,4.16,1966,2025,Cu‑Ni 50‑won.
+103,100 Won (Korean Won),South Korea,100 Won,Cu‑Ni,24,1.5,5.42,1966,2025,Yi Sun‑sin reverse.
+104,500 Won (Korean Won),South Korea,500 Won,Cu‑Ni,26.5,2,7.7,1966,2025,Crane reverse.
+105,1 Sen (Malaysian Ringgit),Malaysia,1 Sen,Copper/steel (approx.),16.2,1.79,2.3,1966,2025,Common low-denomination coin.
+106,5 Sen (Malaysian Ringgit),Malaysia,5 Sen,Copper/steel (approx.),18.22,1.79,3.4,1966,2025,Small circulation coin.
+107,10 Sen (Malaysian Ringgit),Malaysia,10 Sen,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+108,20 Sen (Malaysian Ringgit),Malaysia,20 Sen,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+109,50 Sen (Malaysian Ringgit),Malaysia,50 Sen,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+110,5 Centavos (Mexican peso),Mexico,5 Centavos,Copper/steel (approx.),18.22,1.79,6.9,1966,2025,Small circulation coin.
+111,10 Centavos (Mexican peso),Mexico,10 Centavos,Cu‑Ni/steel (approx.),20.24,1.79,6.9,1966,2025,Mid‑size circulation coin.
+112,20 Centavos (Mexican peso),Mexico,20 Centavos,Cu‑Ni/steel (approx.),22.6,1.79,6.9,1966,2025,Mid‑size coin; reeded edge common.
+113,50 Centavos (Mexican peso),Mexico,50 Centavos,Cu‑Ni/steel (approx.),24.28,1.79,6.9,1966,2025,Large multi‑purpose coin.
+114,1 Peso (Mexican peso),Mexico,1 Peso,Varies (approx.),22.27,1.79,6.9,1966,2025,Primary unit coin.
+115,2 Pesos (Mexican peso),Mexico,2 Pesos,Often bimetallic (approx.),25.29,1.79,6.9,1966,2025,High‑value circulation coin.
+116,5 Pesos (Mexican peso),Mexico,5 Pesos,Varies (approx.),26.3,1.79,6.9,1966,2025,High‑value coin; specs vary.
+117,10 Pesos (Mexican peso),Mexico,10 Pesos,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+118,5 Cents (New Zealand dollar),New Zealand,5 Cents,Cupronickel (pre‑2006),19.43,1.3,2.83,1966,2025,Old type; withdrawn 2006.
+119,10 Cents (New Zealand dollar),New Zealand,10 Cents,Copper‑plated steel,20.5,1.7,3.3,1966,2025,Post‑2006 smaller copper‑colour 10c.
+120,20 Cents (New Zealand dollar),New Zealand,20 Cents,Nickel‑plated steel,21.75,1.6,4,1966,2025,Post‑2006 reduced size 20c.
+121,50 Cents (New Zealand dollar),New Zealand,50 Cents,Nickel‑plated steel,24.75,1.7,5,1966,2025,Post‑2006 reduced size 50c.
+122,1 Dollar (New Zealand dollar),New Zealand,1 Dollar,Al‑bronze,23,2.4,8,1966,2025,Kiwibird reverse; gold‑colour.
+123,2 Dollars (New Zealand dollar),New Zealand,2 Dollars,Al‑bronze,26.5,2.7,10,1966,2025,Large gold‑colour coin.
+124,50 Ore (Norwegian Krone),Norway,50 Ore,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+125,1 Krone (Norwegian Krone),Norway,1 Krone,Varies (approx.),22.27,1.79,6.9,1966,2025,Primary unit coin.
+126,5 Kroner (Norwegian Krone),Norway,5 Kroner,Varies (approx.),26.3,1.79,6.9,1966,2025,High‑value coin; specs vary.
+127,10 Kroner (Norwegian Krone),Norway,10 Kroner,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+128,20 Kroner (Norwegian Krone),Norway,20 Kroner,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+129,1 Rupee (Pakistan Rupee),Pakistan,1 Rupee,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+130,2 Rupees (Pakistan Rupee),Pakistan,2 Rupees,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+131,5 Rupees (Pakistan Rupee),Pakistan,5 Rupees,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+132,10 Rupees (Pakistan Rupee),Pakistan,10 Rupees,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+133,1 Sentimo (Philipine peso),Philippines,1 Sentimo,Copper/steel (approx.),16.2,1.79,6.9,1966,2025,Common low-denomination coin.
+134,5 Sentimos (Philipine peso),Philippines,5 Sentimos,Copper/steel (approx.),18.22,1.79,6.9,1966,2025,Small circulation coin.
+135,10 Sentimos (Philipine peso),Philippines,10 Sentimos,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+136,25 Sentimos (Philipine peso),Philippines,25 Sentimos,Copper/steel (approx.),1822,1.79,6.9,1966,2025,Small circulation coin.
+137,1 Piso (Philipine peso),Philippines,1 Piso,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+138,5 Piso (Philipine peso),Philippines,5 Piso,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+139,10 Piso (Philipine peso),Philippines,10 Piso,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+140,1 Grosz (Polish Zloty),Poland,1 Grosz,Copper/steel (approx.),16.2,1.79,6.9,1966,2025,Common low-denomination coin.
+141,2 Grosze (Polish Zloty),Poland,2 Grosze,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+142,5 Groszy (Polish Zloty),Poland,5 Groszy,Copper/steel (approx.),18.22,1.79,6.9,1966,2025,Small circulation coin.
+143,10 Groszy (Polish Zloty),Poland,10 Groszy,Cu‑Ni/steel (approx.),20.24,1.79,6.9,1966,2025,Mid‑size circulation coin.
+144,20 Groszy (Polish Zloty),Poland,20 Groszy,Cu‑Ni/steel (approx.),22.26,1.79,6.9,1966,2025,Mid‑size coin; reeded edge common.
+145,50 Groszy (Polish Zloty),Poland,50 Groszy,Cu‑Ni/steel (approx.),24.28,1.79,6.9,1966,2025,Large multi‑purpose coin.
+146,1 Zloty (Polish Zloty),Poland,1 Zloty,Varies (approx.),22.27,1.79,6.9,1966,2025,Primary unit coin.
+147,2 Zlote (Polish Zloty),Poland,2 Zlote,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+148,5 Zlotych (Polish Zloty),Poland,5 Zlotych,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+149,1 Kopek (Russian Ruble),Russia,1 Kopek,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+150,5 Kopeks (Russian Ruble),Russia,5 Kopeks,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+151,10 Kopeks (Russian Ruble),Russia,10 Kopeks,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+152,50 Kopeks (Russian Ruble),Russia,50 Kopeks,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+153,1 Ruble (Russian Ruble),Russia,1 Ruble,Varies (approx.),22.27,1.79,6.9,1966,2025,Primary unit coin.
+154,2 Rubles (Russian Ruble),Russia,2 Rubles,Often bimetallic (approx.),25.29,1.79,6.9,1966,2025,High‑value circulation coin.
+155,5 Rubles (Russian Ruble),Russia,5 Rubles,Varies (approx.),26.3,1.79,6.9,1966,2025,High‑value coin; specs vary.
+156,10 Rubles (Russian Ruble),Russia,10 Rubles,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+157,1 Cent (Singapore Dollar),Singapore,1 Cent,Copper‑plated steel,15.98,1.22,1.24,1966,2025,Series III smaller 1‑cent (2002–2013).
+158,5 Cents (Singapore Dollar),Singapore,5 Cents,Nickel‑plated steel,16.75,1.22,1.72,1966,2025,Fifth‑series 5‑cent coin.
+159,10 Cents (Singapore Dollar),Singapore,10 Cents,Nickel‑plated steel,18.5,1.22,2.36,1966,2025,Fifth‑series 10‑cent coin.
+160,20 Cents (Singapore Dollar),Singapore,20 Cents,Nickel‑plated steel,21.36,1.6,4.5,1966,2025,Fifth‑series 20‑cent coin.
+161,50 Cents (Singapore Dollar),Singapore,50 Cents,Nickel‑plated steel,24.66,1.76,6.7,1966,2025,Fifth‑series 50‑cent coin.
+162,1 Dollar (Singapore Dollar),Singapore,1 Dollar,Bimetallic,23,2.5,6.3,1966,2025,Bimetallic $1 (2013–).
+163,5 Dollars (Singapore Dollar),Singapore,5 Dollars,Commemorative,22.5,1.59,6.9,1966,2025,High‑denomination commemorative; specs vary.
+164,5 Cents (South African Rand),South Africa,5 Cents,Bronze‑plated steel,19,1.6,3,1966,2025,Civet cat design; modern issues.
+165,10 Cents (South African Rand),South Africa,10 Cents,Bronze‑plated steel,20,1.6,3.5,1966,2025,Protea design.
+166,20 Cents (South African Rand),South Africa,20 Cents,Bronze‑plated steel,21,1.6,4,1966,2025,King protea design.
+167,50 Cents (South African Rand),South Africa,50 Cents,Nickel‑plated steel,22,1.8,5,1966,2025,Arum lily design.
+168,1 Rand (South African Rand),South Africa,1 Rand,Nickel‑plated steel,23,1.9,5,1966,2025,Springbok design.
+169,2 Rand (South African Rand),South Africa,2 Rand,Nickel‑plated steel,26,2,6.5,1966,2025,Kudu design.
+170,5 Rand (South African Rand),South Africa,5 Rand,Bimetallic,26,2,9.5,1966,2025,Bimetallic high‑value coin.
+171,10 Ore (Swedish Krona),Sweden,10 Ore,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+172,50 Ore (Swedish Krona),Sweden,50 Ore,Varies (approx.),22.27,1.79,6.9,1966,2025,Specs vary by series.
+173,1 Krona (Swedish Krona),Sweden,1 Krona,Varies (approx.),22.5,1.79,6.9,1966,2025,Primary unit coin.
+174,2 Kronor (Swedish Krona),Sweden,2 Kronor,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+175,5 Kronor (Swedish Krona),Sweden,5 Kronor,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+176,10 Kronor (Swedish Krona),Sweden,10 Kronor,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+177,1 Rappen (Swiss Franc),Switzerland,1 Rappen,Copper/steel (approx.),16.2,1.79,6.9,1966,2025,Common low-denomination coin.
+178,5 Rappen (Swiss Franc),Switzerland,5 Rappen,Copper/steel (approx.),18.22,1.79,6.9,1966,2025,Small circulation coin.
+179,10 Rappen (Swiss Franc),Switzerland,10 Rappen,Cu‑Ni/steel (approx.),20.24,1.79,6.9,1966,2025,Mid‑size circulation coin.
+180,20 Rappen (Swiss Franc),Switzerland,20 Rappen,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+181,1 2 Franc (Swiss Franc),Switzerland,1 2 Franc,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+182,1 Franc (Swiss Franc),Switzerland,1 Franc,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+183,2 Francs (Swiss Franc),Switzerland,2 Francs,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+184,5 Francs (Swiss Franc),Switzerland,5 Francs,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+185,1 2 Dollar (taiwan Dollar),Taiwan,1 2 Dollar,Cu‑Ni,22.5,1.4,3.8,1966,2025,Half‑dollar coin; uncommon.
+186,1 Dollar (taiwan Dollar),Taiwan,1 Dollar,Cu‑Ni,20,1.6,4.4,1966,2025,Standard $1 NTD.
+187,5 Dollars (taiwan Dollar),Taiwan,5 Dollars,Cu‑Ni,22,1.8,4.4,1966,2025,Common 5‑dollar coin.
+188,10 Dollars (taiwan Dollar),Taiwan,10 Dollars,Bimetallic/Ni‑brass,26,2,7.5,1966,2025,Higher value coin.
+189,20 Dollars (taiwan Dollar),Taiwan,20 Dollars,Bimetallic,26,2,8.2,1966,2025,Less common denom.
+190,50 Dollars (taiwan Dollar),Taiwan,50 Dollars,Bimetallic,28,2.2,10,1966,2025,Large denomination coin.
+191,1 Satang (Thai Baht),Thailand,1 Satang,Aluminum‑bronze,15,1.2,1.4,1966,2025,Low‑value satang coin.
+192,5 Satang (Thai Baht),Thailand,5 Satang,Aluminum‑bronze,16,1.3,1.7,1966,2025,Small satang.
+193,10 Satang (Thai Baht),Thailand,10 Satang,Aluminum‑bronze,17,1.3,1.9,1966,2025,Small satang.
+194,25 Satang (Thai Baht),Thailand,25 Satang,Aluminum‑bronze,18,1.4,2.4,1966,2025,Quarter baht subdivision.
+195,50 Satang (Thai Baht),Thailand,50 Satang,Aluminum‑bronze,19,1.4,3,1966,2025,Half baht subdivision.
+196,1 Baht (Thai Baht),Thailand,1 Baht,Cu‑Ni clad,20,1.6,3,1966,2025,Common baht coin.
+197,2 Baht (Thai Baht),Thailand,2 Baht,Al‑bronze,21.75,1.8,4,1966,2025,Gold‑colour coin.
+198,5 Baht (Thai Baht),Thailand,5 Baht,Cu‑Ni,24,1.8,7.5,1966,2025,Large silver‑colour coin.
+199,10 Baht (Thai Baht),Thailand,10 Baht,Bimetallic,26,2,8.5,1966,2025,Bimetallic baht coin.
+200,1 Kurus (Turkish Lira),Turkey,1 Kurus,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+201,5 Kurus (Turkish Lira),Turkey,5 Kurus,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+202,10 Kurus (Turkish Lira),Turkey,10 Kurus,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+203,25 Kurus (Turkish Lira),Turkey,25 Kurus,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+204,50 Kurus (Turkish Lira),Turkey,50 Kurus,Varies (approx.),22.5,1.79,6.9,1966,2025,Specs vary by series.
+205,1 Lira (Turkish Lira),Turkey,1 Lira,Varies (approx.),22.27,1.79,6.9,1966,2025,Primary unit coin.
+206,1 Cent (US Dollar),Usa,1 Cent,Copper‑plated zinc,19.05,1.52,2.5,1966,2025,Lincoln cent; copper‑plated zinc (post‑1982).
+207,5 Cents (US Dollar),Usa,5 Cents,Cupronickel,21.21,1.95,5,1966,2025,Jefferson nickel; no reeding.
+208,1 Dime (US Dollar),Usa,1 Dime,Cupronickel clad,17.91,1.35,2.27,1966,2025,Roosevelt dime; reeded edge.
+209,1 4 Dollar (US Dollar),Usa,1 4 Dollar,Cupronickel clad,24.26,1.75,5.67,1966,2025,Washington quarter; reeded edge.
+210,1 2 Dollar (US Dollar),Usa,1 2 Dollar,Cupronickel clad,30.61,2.15,11.34,1966,2025,Kennedy half dollar; large coin.
+211,1 Dollar (US Dollar),Usa,1 Dollar,Manganese‑brass clad,26.5,2,8.1,1966,2025,Small golden dollar (SBA/Sacagawea/Presidential).
